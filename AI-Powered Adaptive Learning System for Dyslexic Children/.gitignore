@@ -1,0 +1,15 @@
+# Ignore Python virtual environment
+venv/
+.venv/
+env/
+
+# Ignore Node modules
+node_modules/
+
+# Ignore Python cache (safe to ignore)
+__pycache__/
+*.pyc
+
+# Ignore React build output
+build/
+dist/
